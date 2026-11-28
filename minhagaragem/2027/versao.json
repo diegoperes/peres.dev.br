@@ -1,29 +1,29 @@
 {
   "produto": "minhagaragem",
   "edicao": "2027",
-  "versao": "26.11.28.1",
+  "versao": "26.11.28.2",
   "link": "https://www.peres.dev.br/minhagaragem/#baixar",
   "arquivos": [
     {
       "sistema": "android",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.1/MinhaGaragem-2027-Android.apk",
-      "sha256": "727d57eef74307739b936e8dc3be737ef48f499125a59d1d4b59cacabdc451ff"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.2/MinhaGaragem-2027-Android.apk",
+      "sha256": "6613cae2dffc982abcaecaa77d75cfdc66dc03c426f96d3fe52170d0d2e38faf"
     },
     {
       "sistema": "osx-arm64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.1/MinhaGaragem-2027-Mac-AppleSilicon.dmg",
-      "sha256": "b21245be749a954388ea5648928e6c7a8165772f3b35a6f92f360b9e01d413e8"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.2/MinhaGaragem-2027-Mac-AppleSilicon.dmg",
+      "sha256": "69252b5c4e3ba262d805d1f1b3e44537755eec9c725e579b100a3e80fae18951"
     },
     {
       "sistema": "osx-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.1/MinhaGaragem-2027-Mac-Intel.dmg",
-      "sha256": "47b09a307c3b57ac518e38bbc2a121844552e3c7f4add1b924aede2edde7ae36"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.2/MinhaGaragem-2027-Mac-Intel.dmg",
+      "sha256": "983fae5c2e33d3df80e488de516eb7b3de5ecfd1ca36c736ec937600b33752c3"
     },
     {
       "sistema": "win-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.1/MinhaGaragem-2027-Windows.exe",
-      "sha256": "a83f3a51eecb6e7a9f256ac703c6065b155687693fcc48d2e76802176714e22b"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/minhagaragem-2027-v26.11.28.2/MinhaGaragem-2027-Windows.exe",
+      "sha256": "d06c0ca2ac86c50aad9296a58a6744b5d3c37e85b4292bb11c1fb992266cfa71"
     }
   ],
-  "assinatura": "gYln_l6uTe5LbOXAHu0iQ6BeysWRc-nx9W-FnLRL84ISRyL5pm7OBMaro-6fwm1QplAlcQHChfqJfCKicengCw"
+  "assinatura": "pGsxXhkTjdO140yO-91YZtX0HGaru5lUOuBB2WGGinkhdpQQP_654tVy1vaqbnmQyX6y2gOc_fHaqxP_xykWBQ"
 }
