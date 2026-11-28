@@ -1,29 +1,29 @@
 {
   "produto": "mywork",
   "edicao": "2027",
-  "versao": "26.11.28.1",
+  "versao": "26.11.28.2",
   "link": "https://www.peres.dev.br/mywork/#baixar",
   "arquivos": [
     {
       "sistema": "android",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.1/MyWork-2027-Android.apk",
-      "sha256": "9d983d2506f7a219defdca843c5e9b2a3f866d32b1f4252eabd35b78ef54472a"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Android.apk",
+      "sha256": "6f6fd5c3fd558959d481262567c9746957d120761a7b4c5ad8b7c3d2246fe6cb"
     },
     {
       "sistema": "osx-arm64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.1/MyWork-2027-Mac-AppleSilicon.dmg",
-      "sha256": "a685868cd3a086c093449f7921aa4ec22c76f73c7b2f8c48fc35651f1a6659fd"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Mac-AppleSilicon.dmg",
+      "sha256": "52086011771cdc7a44f3decb4e476fb61e9a644a26bb8d8e7b78cecd3bcf393c"
     },
     {
       "sistema": "osx-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.1/MyWork-2027-Mac-Intel.dmg",
-      "sha256": "0062374bfb356d611afeeba198deb7e35e72d98a437cff7a2c7b9596063cb541"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Mac-Intel.dmg",
+      "sha256": "1464b92cb93db831bd9241a53ecb17a8d20cf1f1c69ca87dab906e2c82f025b2"
     },
     {
       "sistema": "win-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.1/MyWork-2027-Windows.exe",
-      "sha256": "a3c3900b4d0fd2dce1c01106c882cafe43858df138d0e98d8ef67a0d12c2bfe8"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Windows.exe",
+      "sha256": "9b8d1659651601873267c139a528e6b384831b7162bab60f5f8d3a0440290aee"
     }
   ],
-  "assinatura": "qXpBy489rvTWwnTvgxvPbF2TkvIfN8r3r6ffPGyTLtVPa03jYEU95g5JpRVayQC_2d7ktCtn_QFaK6gg2zumAw"
+  "assinatura": "L7TugTjJ_tXAxKh03C9mBlQmvftL6Mge5kxBdjQUJrv3ZHhBPQEa5gMVAmd9FhqZJ_TZKZciKHnQZNuDubI0Bw"
 }
