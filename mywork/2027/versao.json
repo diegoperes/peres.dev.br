@@ -1,29 +1,29 @@
 {
   "produto": "mywork",
   "edicao": "2027",
-  "versao": "26.11.28.2",
+  "versao": "26.12.9.1",
   "link": "https://www.peres.dev.br/mywork/#baixar",
   "arquivos": [
     {
       "sistema": "android",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Android.apk",
-      "sha256": "6f6fd5c3fd558959d481262567c9746957d120761a7b4c5ad8b7c3d2246fe6cb"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.12.9.1/MyWork-2027-Android.apk",
+      "sha256": "d53d144ca3d3cea8b74e07044dedb2711f3d0434cb724e0b3d8cf7d4acd56c5b"
     },
     {
       "sistema": "osx-arm64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Mac-AppleSilicon.dmg",
-      "sha256": "52086011771cdc7a44f3decb4e476fb61e9a644a26bb8d8e7b78cecd3bcf393c"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.12.9.1/MyWork-2027-Mac-AppleSilicon.dmg",
+      "sha256": "1ba8b5c8b95596f2209e85ff2e9b57c7475fcf2893d1b691be99df1f76a83ea8"
     },
     {
       "sistema": "osx-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Mac-Intel.dmg",
-      "sha256": "1464b92cb93db831bd9241a53ecb17a8d20cf1f1c69ca87dab906e2c82f025b2"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.12.9.1/MyWork-2027-Mac-Intel.dmg",
+      "sha256": "48d88d1696211238be95284b796e40760a8ba1305bfbd1063e3f10e5a67eeef5"
     },
     {
       "sistema": "win-x64",
-      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.11.28.2/MyWork-2027-Windows.exe",
-      "sha256": "9b8d1659651601873267c139a528e6b384831b7162bab60f5f8d3a0440290aee"
+      "url": "https://github.com/diegoperes/peres.dev.br/releases/download/mywork-2027-v26.12.9.1/MyWork-2027-Windows.exe",
+      "sha256": "2c909b23dae0404c0d4c23dec8c8b7a5f3973cb7f666a81ed4884cf8615314a2"
     }
   ],
-  "assinatura": "L7TugTjJ_tXAxKh03C9mBlQmvftL6Mge5kxBdjQUJrv3ZHhBPQEa5gMVAmd9FhqZJ_TZKZciKHnQZNuDubI0Bw"
+  "assinatura": "l36fpg-vrLksM1gQ8RJe_RM05OpWHFZEdGXwUhoTJr7lIvmNJxa1iXqI2CNiTNyVqGxkClmiK_Os_KauUDAmAQ"
 }
